@@ -1,4 +1,14 @@
-﻿## [12.1.0.26]
+﻿## [12.1.0.28]
+
+**Novidades**
+
+* [ODSML-36927](http://odoo.tecnospeed.local/odoo/project/40/tasks/36927) - Adicionada a propriedade DadosPFX para utilizar o certificado A1 em base64, somente em memória (requer HttpLibs com sbb)
+
+**Correções**
+
+* [ODSML-38221](http://odoo.tecnospeed.local/odoo/project/40/tasks/38221) - [NFC-e] DANFCE: corrigido qCom/vUnCom inteiro com 5+ dígitos impresso truncado em 4 caracteres.
+
+## [12.1.0.26]
 
 Novidades
 
@@ -589,6 +599,7 @@ https://atendimento.tecnospeed.com.br/hc/pt-br/articles/360005918634
 ## [8.0.55.8730]
 
 * Corre&ccedil;&otilde;es e melhorias diversos.
+
 
 
 
