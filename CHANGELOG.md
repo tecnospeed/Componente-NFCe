@@ -1,4 +1,10 @@
-﻿## [12.1.0.28]
+﻿## [12.1.0.30]
+
+* Novidades
+
+* [ODSML-38612](http://odoo.tecnospeed.local/odoo/project/40/tasks/38612) - Compatibilizando com à Nota Técnica [2025.002 versão 1.60](https://blog.tecnospeed.com.br/nota-tecnica-reforma-tributaria-nfe-nfce/)
+
+## [12.1.0.28]
 
 **Novidades**
 
@@ -599,6 +605,7 @@ https://atendimento.tecnospeed.com.br/hc/pt-br/articles/360005918634
 ## [8.0.55.8730]
 
 * Corre&ccedil;&otilde;es e melhorias diversos.
+
 
 
 
